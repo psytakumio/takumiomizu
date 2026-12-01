@@ -6,7 +6,7 @@ title: "研究業績"
 
 ::: {.pub-list}
 
-**[3]** **Omizu, T.** and Kunisato, Y. (in press).Rethinking Emotional Granularity: A Dynamic Network Approach Using GVAR and Stochastic Differential Equations. Behaviormetrika.
+**[3]** **Omizu, T.** and Kunisato, Y. (2026).Rethinking Emotional Granularity: A Dynamic Network Approach Using GVAR and Stochastic Differential Equations. Behaviormetrika. [[DOI]](https://link.springer.com/article/10.1007/s41237-026-00323-7)
 
 **[2]** 江川伊織・**大水拓海**・国里愛彦（2026）. 計算論的アプローチにおける不確実性下の意思決定・学習課題：スコーピングレビューによる選定指針. *認知科学*, 33(3), 593-607. [[DOI]](https://doi.org/10.11225/cs.2026.021)
 
